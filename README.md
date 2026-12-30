@@ -7,7 +7,7 @@ A static Firebase Hosting site for Leo Ricci.
 - `/` — personal landing page
 - `/fantasy/` — mobile-first and desktop-ready fantasy football draft guide
 
-The Shotgun AI product site (`shotgun.leo-ricci.com`) lives in the [`shotgun-ai`](https://github.com/ldricci3/shotgun-ai) repository under `website/`.
+The Shotgun AI product site (`shotgunai.app`) lives in the [`shotgun-ai`](https://github.com/ldricci3/shotgun-ai) repository under `website/`.
 
 ## Local preview
 
